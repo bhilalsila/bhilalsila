@@ -31,17 +31,16 @@
 ## 📊 GitHub Stats
 
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=bhilalsila&theme=panda&hide_border=false&include_all_commits=false&count_private=false" alt="GitHub Stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=bhilalsila&theme=github_dark" alt="GitHub Stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=bhilalsila&theme=github_dark" alt="Top Languages" />
 </p>
 
 <p align="left">
-  <img src="https://nirzak-streak-stats.vercel.app/?user=bhilalsila&theme=panda&hide_border=false" alt="GitHub Streak" />
-</p>
-
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bhilalsila&theme=panda&hide_border=false&include_all_commits=false&count_private=false&layout=compact" alt="Top Languages" />
+  <img src="https://streak-stats.demolab.com/?user=bhilalsila&theme=panda" alt="GitHub Streak" />
 </p>
 
 ---
 
-[![Profile Views](https://visitcount.itsvg.in/api?id=bhilalsila&icon=7&color=5)](https://visitcount.itsvg.in)
+<p align="left">
+  <img src="https://komarev.com/ghpvc/?username=bhilalsila&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile Views" />
+</p>
